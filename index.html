@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A modern, responsive dark mode toggle demo with localStorage persistence and smooth transitions." />
+  <title>Dark Mode Toggle — Theme Switcher</title>
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== Header ========== -->
+  <header>
+    <div class="logo">
+      <!-- Inline SVG logo icon -->
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="5" />
+        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+      </svg>
+      Toggle
+    </div>
+
+    <!-- Theme Toggle Switch -->
+    <div class="theme-toggle-wrap">
+      <span class="toggle-icon sun" aria-hidden="true">☀️</span>
+
+      <input
+        type="checkbox"
+        id="theme-toggle"
+        class="theme-toggle-input"
+        aria-label="Toggle dark mode"
+      />
+      <label for="theme-toggle" class="theme-toggle-label">
+        <span class="toggle-track"></span>
+        <span class="toggle-knob"></span>
+      </label>
+
+      <span class="toggle-icon moon" aria-hidden="true">🌙</span>
+    </div>
+  </header>
+
+  <!-- ========== Main Content ========== -->
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Experience Seamless Themes</h1>
+      <p>Toggle between light and dark mode with a single click. Your preference is remembered across sessions.</p>
+    </section>
+
+    <!-- Cards Grid -->
+    <section class="cards">
+      <article class="card" id="card-persist">
+        <span class="card-icon" aria-hidden="true">💾</span>
+        <h3>Persistent Preference</h3>
+        <p>Your chosen theme is saved to localStorage and restored automatically on every visit.</p>
+        <div class="card-tags">
+          <span class="tag">localStorage</span>
+          <span class="tag">Auto-restore</span>
+        </div>
+      </article>
+
+      <article class="card" id="card-transitions">
+        <span class="card-icon" aria-hidden="true">✨</span>
+        <h3>Smooth Transitions</h3>
+        <p>CSS transitions ensure background and text colors blend gracefully between themes.</p>
+        <div class="card-tags">
+          <span class="tag">CSS Variables</span>
+          <span class="tag">Animations</span>
+        </div>
+      </article>
+
+      <article class="card" id="card-responsive">
+        <span class="card-icon" aria-hidden="true">📱</span>
+        <h3>Fully Responsive</h3>
+        <p>Works beautifully across all screen sizes — from wide desktops to compact mobile screens.</p>
+        <div class="card-tags">
+          <span class="tag">Mobile-first</span>
+          <span class="tag">Adaptive</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Features Checklist -->
+    <section class="features">
+      <h2>What's Under the Hood</h2>
+      <ul class="feature-list">
+        <li>
+          <span class="check" aria-hidden="true">✓</span>
+          CSS custom properties power all theme colors
+        </li>
+        <li>
+          <span class="check" aria-hidden="true">✓</span>
+          Semantic HTML with accessible toggle control
+        </li>
+        <li>
+          <span class="check" aria-hidden="true">✓</span>
+          Zero external dependencies — pure vanilla JS
+        </li>
+        <li>
+          <span class="check" aria-hidden="true">✓</span>
+          Glassmorphism card design with backdrop blur
+        </li>
+        <li>
+          <span class="check" aria-hidden="true">✓</span>
+          Sun &amp; moon icons animate with the toggle
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer>
+    <p>Built with ❤️ using HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
